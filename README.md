@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DALL-E Mini Image Generator
 
 ## Project Overview
@@ -51,3 +52,6 @@ Open the notebook in Google Colab, initialize the runtime, load the model, and e
 ## Author
 Anirban Bagchi
 
+=======
+# DALL_E_Mini_Image_Generator
+>>>>>>> a2c2e3982d47462a1bd0a1bfa105494401246272
